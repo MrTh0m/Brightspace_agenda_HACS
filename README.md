@@ -12,7 +12,7 @@ Affiche les prochains événements de [Brightspace Agenda](https://github.com/Mr
 
 ### 1 — Ajouter le dépôt dans HACS
 
-HACS → Menu (⋮) → **Dépôts personnalisés** → coller `https://github.com/MrTh0m/Brightspace_agenda_HACS` → catégorie **Intégration** → Ajouter.
+HACS → Menu (⋮) → **Dépôts personnalisés** → coller `https://github.com/nidobyte-fr/Brightspace_agenda_HACS` → catégorie **Intégration** → Ajouter.
 
 Puis : HACS → Intégrations → **Brightspace Agenda** → Télécharger → Redémarrer HA.
 
@@ -127,6 +127,11 @@ action:
 ```
 
 ## Notes de version
+
+### 1.3.1 · 20 décembre 2026
+
+- Le dépôt est passé sous l'organisation GitHub **nidobyte-fr** : `https://github.com/nidobyte-fr/Brightspace_agenda_HACS`. L'ancienne adresse redirige vers la nouvelle. Si HACS ne trouve plus les mises à jour, retirez le dépôt personnalisé et ajoutez-le de nouveau avec la nouvelle adresse : l'intégration et sa configuration sont conservées.
+- Aucun changement de fonctionnement.
 
 ### 1.3.0 · 11 novembre 2026
 
