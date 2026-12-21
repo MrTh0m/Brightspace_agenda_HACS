@@ -25,7 +25,7 @@ jobs:
     name: Créer la release de la version
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Lire la version
         id: version
         run: |
