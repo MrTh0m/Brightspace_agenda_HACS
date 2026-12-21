@@ -1,0 +1,14 @@
+# Dependabot : alertes et mises à jour des dépendances (voir SECURITY.md).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    target-branch: main
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "ci"
