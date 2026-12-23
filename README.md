@@ -1,6 +1,6 @@
 # Brightspace Agenda — intégration Home Assistant
 
-Affiche les prochains événements de [Brightspace Agenda](https://github.com/MrTh0m/Brightspace_agenda) dans un tableau de bord Home Assistant.
+Affiche les prochains événements de [Brightspace Agenda](https://github.com/nidobyte-fr/Brightspace_agenda) dans un tableau de bord Home Assistant.
 
 ## Prérequis
 
